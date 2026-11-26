@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib
+		(name "Wolfwagen")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/Wolfwagen.kicad_sym")
+		(options "")
+		(descr "Wolfwagen carrier symbols")
+	)
+)
