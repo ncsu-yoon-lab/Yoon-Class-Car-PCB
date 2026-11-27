@@ -510,7 +510,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "UltraSonicUpdate.kicad_pro",
+    "filename": "YoonClassCar.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -677,8 +677,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Yoon_Lab.kicad_sch",
-        "name": "Yoon_Lab",
+        "filename": "YoonClassCar.kicad_sch",
+        "name": "YoonClassCar",
         "uuid": "dd9883a1-83cb-448a-9674-310d2f70b238"
       }
     ],

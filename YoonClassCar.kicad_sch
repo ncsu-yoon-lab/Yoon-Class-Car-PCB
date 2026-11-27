@@ -5,9 +5,9 @@
 	(uuid "486aaa89-64fa-4739-b25f-e050d7a9f044")
 	(paper "A3")
 	(title_block
-		(title "Wolfwagen V1.0 | Class Car Carrier")
-		(rev "1.0")
-		(comment 1 "Reconstructed from the existing PCB connectivity")
+		(title "Wolfwagen V1.2 | Class Car Carrier")
+		(rev "1.2")
+		(comment 1 "USB-powered Teensy and wire-mounted LM2596 steering regulator")
 	)
 	(lib_symbols
 		(symbol "Wolfwagen:Teensy_4.1"
@@ -2916,6 +2916,146 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Wolfwagen:LM2596_Module"
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -10.16 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "LM2596_Module"
+				(at 10.16 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "Wolfwagen_Module:Seloky_LM2596_WireMount_43x21_Top"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.amazon.com/dp/B0DBVWQGZL"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Seloky LM2596 adjustable buck module with a four-wire connection"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LM2596_Module_0_1"
+				(rectangle
+					(start -10.16 7.62)
+					(end 10.16 -7.62)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LM2596_Module_1_1"
+				(pin power_in line
+					(at -15.24 3.175 0)
+					(length 5.08)
+					(name "IN+"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 -3.175 0)
+					(length 5.08)
+					(name "IN-"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 15.24 3.175 180)
+					(length 5.08)
+					(name "OUT+"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 -3.175 180)
+					(length 5.08)
+					(name "OUT-"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+			)
+		)
 	)
 	(text "Teensy 4.1"
 		(exclude_from_sim no)
@@ -4294,40 +4434,9 @@
 		)
 		(uuid "cf3bf40d-72d1-52ac-822a-85b40c0e8d8e")
 	)
-	(global_label "CARRIER_VIN"
-		(shape passive)
-		(at 111.76 33.02 0)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify left)
-		)
-		(uuid "ec11e9c1-de7d-5f6c-aab5-60f8a49afe6b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.76 33.02 0)
-			(effects
-				(font
-					(size 1.02 1.02)
-				)
-			)
-			(hide yes)
-		)
-	)
 	(no_connect
 		(at 106.68 35.56)
 		(uuid "25f755e7-2711-58db-bbae-6915c2da1ae5")
-	)
-	(text "USB device power enters through the Teensy module.\nThe USB host ground pads only join each other on the carrier."
-		(exclude_from_sim no)
-		(at 15.24 147.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "a8fd6e67-bbf1-5eb4-ae8e-2acb981847c4")
 	)
 	(text "Voltage sense"
 		(exclude_from_sim no)
@@ -5037,18 +5146,6 @@
 			(hide yes)
 		)
 	)
-	(text "Power and control headers"
-		(exclude_from_sim no)
-		(at 157.48 15.24 0)
-		(effects
-			(font
-				(size 2.04 2.04)
-				(bold yes)
-			)
-			(justify left top)
-		)
-		(uuid "0c92f5ac-979a-528d-9c87-59a6cca10bad")
-	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 203.2 30.48 0)
@@ -5067,7 +5164,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Power Supply"
+		(property "Value" "9V Servo In"
 			(at 207.01 31.63 0)
 			(effects
 				(font
@@ -5076,7 +5173,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Horizontal"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 203.2 30.48 0)
 			(hide yes)
 			(effects
@@ -5103,7 +5200,16 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
+		(property "KiLib_Generator" "connector/pin_header_socket"
+			(at 203.2 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TSW-102-07-G-S"
 			(at 203.2 30.48 0)
 			(hide yes)
 			(effects
@@ -5169,26 +5275,6 @@
 		)
 		(uuid "e9ecc082-d70a-55e6-b3cb-39b70d97f184")
 	)
-	(global_label "CARRIER_VIN"
-		(shape passive)
-		(at 193.04 33.02 180)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify right)
-		)
-		(uuid "d85d5ef7-aa5d-581b-8a02-250f18b6d75e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.04 33.02 0)
-			(effects
-				(font
-					(size 1.02 1.02)
-				)
-			)
-			(hide yes)
-		)
-	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
 		(at 203.2 45.72 0)
@@ -5207,7 +5293,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SERVO"
+		(property "Value" "Steering Servo"
 			(at 207.01 46.87 0)
 			(effects
 				(font
@@ -5216,7 +5302,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Horizontal"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 203.2 45.72 0)
 			(hide yes)
 			(effects
@@ -5243,7 +5329,16 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
+		(property "KiLib_Generator" "connector/pin_header_socket"
+			(at 203.2 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TSW-103-07-G-S"
 			(at 203.2 45.72 0)
 			(hide yes)
 			(effects
@@ -5312,26 +5407,6 @@
 		)
 		(uuid "5e0eb90e-808e-59f8-ba1b-be0ee2b94682")
 	)
-	(global_label "CARRIER_VIN"
-		(shape passive)
-		(at 193.04 45.72 180)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify right)
-		)
-		(uuid "734cd158-2add-5ff4-9a58-46e345142045")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.04 45.72 0)
-			(effects
-				(font
-					(size 1.02 1.02)
-				)
-			)
-			(hide yes)
-		)
-	)
 	(wire
 		(pts
 			(xy 198.12 48.26)
@@ -5390,7 +5465,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Horizontal"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
 			(at 203.2 60.96 0)
 			(hide yes)
 			(effects
@@ -5417,7 +5492,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
+		(property "KiLib_Generator" "connector/pin_header_socket"
 			(at 203.2 60.96 0)
 			(hide yes)
 			(effects
@@ -5667,26 +5742,6 @@
 		)
 		(uuid "55be3711-d82c-54bd-866d-a947ead309b1")
 	)
-	(global_label "CARRIER_VIN"
-		(shape passive)
-		(at 193.04 81.28 180)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify right)
-		)
-		(uuid "92f06237-088b-53a7-ab75-4461749b15ee")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.04 81.28 0)
-			(effects
-				(font
-					(size 1.02 1.02)
-				)
-			)
-			(hide yes)
-		)
-	)
 	(wire
 		(pts
 			(xy 198.12 83.82)
@@ -5717,17 +5772,6 @@
 			)
 			(hide yes)
 		)
-	)
-	(text "J2 pin 2 is CARRIER_VIN despite the 3.3 V silkscreen.\nCARRIER_VIN connects to Teensy VIN and the VCC pins\nof J6, J8 and J9. Keep 6 V and 9 V off this net.\nFor USB-powered testing, use an external 6 V supply\nfor the steering servo and share ground."
-		(exclude_from_sim no)
-		(at 157.48 91.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "a6d1ded0-dac0-5398-b5b1-c82f3b732b45")
 	)
 	(text "Teensy expansion"
 		(exclude_from_sim no)
@@ -6342,26 +6386,6 @@
 			(type default)
 		)
 		(uuid "9c38fe7e-4077-523b-bcd6-fb6c84078bff")
-	)
-	(global_label "CARRIER_VIN"
-		(shape passive)
-		(at 185.42 193.04 180)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify right)
-		)
-		(uuid "a7603b28-f434-548d-b8c5-9f39a631c6a3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 185.42 193.04 0)
-			(effects
-				(font
-					(size 1.02 1.02)
-				)
-			)
-			(hide yes)
-		)
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
@@ -7375,7 +7399,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Horizontal"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
 			(at 283.21 74.93 0)
 			(hide yes)
 			(effects
@@ -8447,26 +8471,6 @@
 		)
 		(uuid "e593816c-a1a2-5a01-977e-1d66f0b3e8e7")
 	)
-	(global_label "CARRIER_VIN"
-		(shape passive)
-		(at 273.05 162.56 180)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify right)
-		)
-		(uuid "d50a3135-fdc9-552c-8ebd-bb56cd0ca7fd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 273.05 162.56 0)
-			(effects
-				(font
-					(size 1.02 1.02)
-				)
-			)
-			(hide yes)
-		)
-	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 368.3 157.48 0)
@@ -8663,26 +8667,6 @@
 			(type default)
 		)
 		(uuid "f3c57510-c758-50c0-b7bf-628cd554730d")
-	)
-	(global_label "CARRIER_VIN"
-		(shape passive)
-		(at 358.14 162.56 180)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify right)
-		)
-		(uuid "a6f6a52b-9bcb-5fbf-a9cc-04e0015ace1c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 358.14 162.56 0)
-			(effects
-				(font
-					(size 1.02 1.02)
-				)
-			)
-			(hide yes)
-		)
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
@@ -8982,7 +8966,181 @@
 			(hide yes)
 		)
 	)
-	(text "J8 and J9 use pins 1/2/3/4 for GND, ECHO, TRIG and CARRIER_VIN.\nECHO routes to J10 and TRIG to J11. Both require jumpers to reach the Teensy.\nUse a separate 3.3 V supply connection for 3.3 V ultrasonic wiring."
+	(global_label "USB_5V"
+		(shape passive)
+		(at 111.76 33.02 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "358800d5-75c5-5c4a-bc59-b841d70609d1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.76 33.02 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+			(hide yes)
+		)
+	)
+	(text "USB device power enters through the Teensy module.\nThe USB device VIN/VUSB link stays intact.\nThe USB host ground pads only join each other on the carrier."
+		(exclude_from_sim no)
+		(at 15.24 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "da8d8784-f6d2-5345-991f-e6c10f40be61")
+	)
+	(text "Servo, ESC and OLED headers"
+		(exclude_from_sim no)
+		(at 157.48 15.24 0)
+		(effects
+			(font
+				(size 2.04 2.04)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "f58ec239-3098-5fb8-9d89-fc01f3e1359d")
+	)
+	(global_label "SERVO_9V_IN"
+		(shape passive)
+		(at 193.04 33.02 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "90c268a5-2541-52bb-ad3a-d7e37996a5f4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 193.04 33.02 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+			(hide yes)
+		)
+	)
+	(global_label "SERVO_6V"
+		(shape passive)
+		(at 193.04 45.72 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "6891b9b8-f6b9-5a83-b733-ba8a3fafecc3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 193.04 45.72 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+			(hide yes)
+		)
+	)
+	(global_label "USB_5V"
+		(shape passive)
+		(at 193.04 81.28 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "fb1fb3eb-639d-5396-a333-108747d8703b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 193.04 81.28 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+			(hide yes)
+		)
+	)
+	(text "J1 sends nominal 9 V to the LM2596 module. The module powers J2.\nJ2 pins 1/2/3 are GND, 6 V and PWM from D18.\nJ6, J8 and J9 use USB-derived 5 V via the original\nVIN/VUSB link on the Teensy module."
+		(exclude_from_sim no)
+		(at 157.48 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "08e746c1-19d7-5a53-a64f-18f55bc73d78")
+	)
+	(global_label "USB_5V"
+		(shape passive)
+		(at 185.42 193.04 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "4f1a7f6f-a4ce-5a30-b12f-3f9e4adb7888")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 185.42 193.04 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+			(hide yes)
+		)
+	)
+	(global_label "USB_5V"
+		(shape passive)
+		(at 273.05 162.56 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "205990da-c268-5b65-af9c-d16e20cbf5dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 273.05 162.56 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+			(hide yes)
+		)
+	)
+	(global_label "USB_5V"
+		(shape passive)
+		(at 358.14 162.56 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "721b2c21-34f4-588f-8013-f947ee0d84ef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 358.14 162.56 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+			(hide yes)
+		)
+	)
+	(text "J8 and J9 use pins 1/2/3/4 for GND, ECHO, TRIG and USB_5V.\nECHO routes to J10 and TRIG to J11. Both require jumpers to reach the Teensy.\nUse a separate 3.3 V supply connection for 3.3 V ultrasonic wiring."
 		(exclude_from_sim no)
 		(at 246.38 193.04 0)
 		(effects
@@ -8991,7 +9149,343 @@
 			)
 			(justify left top)
 		)
-		(uuid "311072c0-50df-5706-ae54-af91bc395f31")
+		(uuid "1460efe3-67dd-52b6-a333-bb5908931ec6")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 251.46 250.19 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "aaa1ee37-fb12-56fb-9917-0b820041ddb4")
+		(property "Reference" "#FLG005"
+			(at 251.46 250.19 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 251.46 245.99 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 245.99 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 245.99 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 251.46 245.99 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc21f62b-9ed7-5158-8038-a8cf47a86b6c")
+		)
+		(instances
+			(project "YoonClassCar"
+				(path "/486aaa89-64fa-4739-b25f-e050d7a9f044"
+					(reference "#FLG005")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "Steering servo power module"
+		(exclude_from_sim no)
+		(at 126.365 229.87 0)
+		(effects
+			(font
+				(size 2.04 2.04)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "42dcf87c-cad7-5964-aaf0-921804ea6a0f")
+	)
+	(text "Set the module to 6.0 V and verify at the output before fitting the servo."
+		(exclude_from_sim no)
+		(at 126.365 235.585 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2925c11d-408f-5880-a12b-8e785e607690")
+	)
+	(text "Mount on the left of the component side using cable ties and insulating spacers."
+		(exclude_from_sim no)
+		(at 126.365 240.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d76f1259-c194-596d-88a1-0effe56403de")
+	)
+	(symbol
+		(lib_id "Wolfwagen:LM2596_Module")
+		(at 194.31 253.365 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f9e93b5e-b97f-5b83-9cb8-755cd716b20b")
+		(property "Reference" "U4"
+			(at 185.42 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Seloky LM2596 Module"
+			(at 199.39 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Wolfwagen_Module:Seloky_LM2596_WireMount_43x21_Top"
+			(at 194.31 253.365 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.amazon.com/dp/B0DBVWQGZL"
+			(at 194.31 253.365 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Seloky LM2596 adjustable buck module with a four-wire connection"
+			(at 194.31 253.365 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B0DBVWQGZL"
+			(at 194.31 253.365 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bca8e4c9-08eb-5080-b36a-659c48a8119e")
+		)
+		(pin "2"
+			(uuid "b98c28e6-d633-5dd8-99d7-98b29c5aea7d")
+		)
+		(pin "3"
+			(uuid "428d942e-e874-5a15-8f75-e0184ebd3d67")
+		)
+		(pin "4"
+			(uuid "154c95a0-b727-5894-9327-213965ab9c83")
+		)
+		(instances
+			(project "YoonClassCar"
+				(path "/486aaa89-64fa-4739-b25f-e050d7a9f044"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 179.07 250.19)
+			(xy 173.99 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29e2acb8-7224-5732-8a85-4bb761917b88")
+	)
+	(global_label "SERVO_9V_IN"
+		(shape passive)
+		(at 173.99 250.19 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "810170a8-c1ac-5e4f-ad7b-4415afa57fd7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 250.19 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+			(hide yes)
+		)
+	)
+	(wire
+		(pts
+			(xy 179.07 256.54)
+			(xy 173.99 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb2be7c6-05c9-5b3f-b511-8134b9f9282f")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 173.99 256.54 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "e6b71c3e-ec08-531e-bef2-f257bb39eb2c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 256.54 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+			(hide yes)
+		)
+	)
+	(wire
+		(pts
+			(xy 209.55 250.19)
+			(xy 214.63 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7c34f91-0c0c-5eee-82d5-965fc483ce6b")
+	)
+	(global_label "SERVO_6V"
+		(shape passive)
+		(at 214.63 250.19 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "e15559e8-68bc-50b0-b29d-f6581d55029b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 250.19 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+			(hide yes)
+		)
+	)
+	(wire
+		(pts
+			(xy 209.55 256.54)
+			(xy 214.63 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16a24af8-ca34-5c41-89a4-d57a355b1a0d")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 214.63 256.54 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "f5693a43-0788-55cd-bf35-d1e393287002")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 256.54 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+			(hide yes)
+		)
+	)
+	(wire
+		(pts
+			(xy 251.46 250.19)
+			(xy 248.92 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d3b923e-cfdb-5769-8354-76f3bc16d47a")
+	)
+	(global_label "SERVO_9V_IN"
+		(shape passive)
+		(at 248.92 250.19 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "fb7bbc06-6728-506c-b451-2a0174098769")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 250.19 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+			(hide yes)
+		)
 	)
 	(sheet_instances
 		(path "/"

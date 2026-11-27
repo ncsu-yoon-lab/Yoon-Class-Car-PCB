@@ -7,4 +7,11 @@
 		(options "")
 		(descr "Teensy footprint recovered from the carrier PCB")
 	)
+	(lib
+		(name "Wolfwagen_Module")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/WolfwagenModule.pretty")
+		(options "")
+		(descr "Wire-mounted regulator modules")
+	)
 )
