@@ -110,7 +110,7 @@
 		)
 	)
 	(fp_text user "OUT+"
-		(at 16.25 17.95 90)
+		(at 18.7 14.75 90)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -120,7 +120,7 @@
 		)
 	)
 	(fp_text user "OUT-"
-		(at 12.75 17.95 90)
+		(at 10.45 14.75 90)
 		(layer "F.SilkS")
 		(effects
 			(font

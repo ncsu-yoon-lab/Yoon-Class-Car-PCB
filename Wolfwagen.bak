@@ -1,0 +1,1555 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "LM2596_Module"
+		(pin_names
+			(offset 0.762)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -10.16 10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LM2596_Module"
+			(at 10.16 10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Wolfwagen_Module:Seloky_LM2596_WireMount_43x21_Top"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.amazon.com/dp/B0DBVWQGZL"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Seloky LM2596 adjustable buck module with a four-wire connection"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LM2596_Module_0_1"
+			(rectangle
+				(start -10.16 7.62)
+				(end 10.16 -7.62)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "LM2596_Module_1_1"
+			(pin power_in line
+				(at -15.24 3.175 0)
+				(length 5.08)
+				(name "IN+"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -15.24 -3.175 0)
+				(length 5.08)
+				(name "IN-"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 15.24 3.175 180)
+				(length 5.08)
+				(name "OUT+"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 15.24 -3.175 180)
+				(length 5.08)
+				(name "OUT-"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "LM2596_Voltage_Regulator"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Wolfwagen_Module:LM2596_Voltage_Regulator"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LM2596_Voltage_Regulator_1_1"
+			(rectangle
+				(start -6.35 3.81)
+				(end 6.35 -3.81)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin power_in line
+				(at -8.89 2.54 0)
+				(length 2.54)
+				(name "IN+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -8.89 -2.54 0)
+				(length 2.54)
+				(name "IN-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 8.89 2.54 180)
+				(length 2.54)
+				(name "OUT+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 8.89 -2.54 180)
+				(length 2.54)
+				(name "OUT-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Teensy_4.1"
+		(pin_names
+			(offset 0.762)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -19.05 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Teensy_4.1"
+			(at 19.05 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Teensy 4.1:MODULE_DEV-16771"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.pjrc.com/store/teensy41.html"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Module for the existing Teensy 4.1 carrier footprint"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Teensy_4.1_0_1"
+			(rectangle
+				(start -19.05 3.81)
+				(end 19.05 -107.95)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "Teensy_4.1_1_1"
+			(pin bidirectional line
+				(at -24.13 0 0)
+				(length 5.08)
+				(name "RX1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "0"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -2.54 0)
+				(length 5.08)
+				(name "TX1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -24.13 -5.08 0)
+				(length 5.08)
+				(name "OUT2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -7.62 0)
+				(length 5.08)
+				(name "LRCLK2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 24.13 -5.08 180)
+				(length 5.08)
+				(name "3.3V"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "3.3V_1"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 24.13 -7.62 180)
+				(length 5.08)
+				(name "3.3V"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "3.3V_2"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 24.13 -10.16 180)
+				(length 5.08)
+				(name "3.3V"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "3.3V_3"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -10.16 0)
+				(length 5.08)
+				(name "BCLK2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -12.7 0)
+				(length 5.08)
+				(name "IN2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 24.13 -12.7 180)
+				(length 5.08)
+				(name "USB_HOST_5V"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "5V"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -24.13 -15.24 0)
+				(length 5.08)
+				(name "OUT1D"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -17.78 0)
+				(length 5.08)
+				(name "RX2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -20.32 0)
+				(length 5.08)
+				(name "TX2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -24.13 -22.86 0)
+				(length 5.08)
+				(name "OUT1C"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -25.4 0)
+				(length 5.08)
+				(name "CS1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -27.94 0)
+				(length 5.08)
+				(name "MOSI"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -30.48 0)
+				(length 5.08)
+				(name "MISO"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -33.02 0)
+				(length 5.08)
+				(name "SCK"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -35.56 0)
+				(length 5.08)
+				(name "A0"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -38.1 0)
+				(length 5.08)
+				(name "A1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -40.64 0)
+				(length 5.08)
+				(name "A2_/_SCL1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -43.18 0)
+				(length 5.08)
+				(name "A3_/_SDA1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -45.72 0)
+				(length 5.08)
+				(name "A4_/_SDA_/_PWM"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -48.26 0)
+				(length 5.08)
+				(name "A5_/_SCL_/_PWM"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -50.8 0)
+				(length 5.08)
+				(name "A6"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -53.34 0)
+				(length 5.08)
+				(name "A7"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -55.88 0)
+				(length 5.08)
+				(name "A8_/_CTX1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -58.42 0)
+				(length 5.08)
+				(name "A9_/_CRX1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -60.96 0)
+				(length 5.08)
+				(name "A10"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -63.5 0)
+				(length 5.08)
+				(name "A11"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -66.04 0)
+				(length 5.08)
+				(name "A12"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -68.58 0)
+				(length 5.08)
+				(name "A13"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -71.12 0)
+				(length 5.08)
+				(name "RX7"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -73.66 0)
+				(length 5.08)
+				(name "TX7"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -76.2 0)
+				(length 5.08)
+				(name "CRX3"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "30"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -78.74 0)
+				(length 5.08)
+				(name "CTX3"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "31"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -24.13 -81.28 0)
+				(length 5.08)
+				(name "OUT1B"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "32"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -83.82 0)
+				(length 5.08)
+				(name "MCLK2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "33"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -86.36 0)
+				(length 5.08)
+				(name "RX8"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "34"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -88.9 0)
+				(length 5.08)
+				(name "TX8"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "35"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -91.44 0)
+				(length 5.08)
+				(name "CS2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "36"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -93.98 0)
+				(length 5.08)
+				(name "CS3"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "37"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -96.52 0)
+				(length 5.08)
+				(name "A14"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "38"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -99.06 0)
+				(length 5.08)
+				(name "A15"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "39"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -101.6 0)
+				(length 5.08)
+				(name "A16"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "40"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -24.13 -104.14 0)
+				(length 5.08)
+				(name "A17"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "41"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 24.13 -33.02 180)
+				(length 5.08)
+				(name "D+"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "D+"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 24.13 -35.56 180)
+				(length 5.08)
+				(name "D-"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "D-"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 24.13 -15.24 180)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "GND1"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 24.13 -17.78 180)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "GND2"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 24.13 -20.32 180)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "GND3"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 24.13 -22.86 180)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "GND4"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 24.13 -25.4 180)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "GND5"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 24.13 -45.72 180)
+				(length 5.08)
+				(name "LED"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "LED"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 24.13 -40.64 180)
+				(length 5.08)
+				(name "ON/OFF"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "ON/OFF"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 24.13 -43.18 180)
+				(length 5.08)
+				(name "PROGRAM"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "PROGRAM"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 24.13 -48.26 180)
+				(length 5.08)
+				(name "R+"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "R+"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 24.13 -50.8 180)
+				(length 5.08)
+				(name "R-"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "R-"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 24.13 -53.34 180)
+				(length 5.08)
+				(name "T+"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "T+"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 24.13 -55.88 180)
+				(length 5.08)
+				(name "T-"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "T-"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 24.13 -27.94 180)
+				(length 5.08)
+				(name "USB_GND"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "USB_GND1"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 24.13 -30.48 180)
+				(length 5.08)
+				(name "USB_GND"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "USB_GND2"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 24.13 -38.1 180)
+				(length 5.08)
+				(name "VBAT"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "VBAT"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 24.13 0 180)
+				(length 5.08)
+				(name "VIN"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "VIN"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 24.13 -2.54 180)
+				(length 5.08)
+				(name "VUSB"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "VUSB"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

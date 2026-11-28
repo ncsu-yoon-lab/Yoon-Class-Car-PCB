@@ -259,7 +259,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "1.2"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -682,13 +682,13 @@
         "uuid": "dd9883a1-83cb-448a-9674-310d2f70b238"
       }
     ],
-    "used_designators": "#PWR1-3,J8-11",
+    "used_designators": "#PWR1-23,J8-11,U4",
     "variants": []
   },
   "sheets": [
     [
       "dd9883a1-83cb-448a-9674-310d2f70b238",
-      "Yoon_Lab"
+      "YoonClassCar"
     ]
   ],
   "text_variables": {},

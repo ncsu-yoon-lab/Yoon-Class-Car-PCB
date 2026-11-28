@@ -2,6 +2,305 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
+	(symbol "LM2596_Module"
+		(pin_names
+			(offset 0.762)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -10.16 10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LM2596_Module"
+			(at 10.16 10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Wolfwagen_Module:Seloky_LM2596_WireMount_43x21_Top"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.amazon.com/dp/B0DBVWQGZL"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Seloky LM2596 adjustable buck module with a four-wire connection"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LM2596_Module_0_1"
+			(rectangle
+				(start -10.16 7.62)
+				(end 10.16 -7.62)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "LM2596_Module_1_1"
+			(pin power_in line
+				(at -15.24 3.175 0)
+				(length 5.08)
+				(name "IN+"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -15.24 -3.175 0)
+				(length 5.08)
+				(name "IN-"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 15.24 3.175 180)
+				(length 5.08)
+				(name "OUT+"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 15.24 -3.175 180)
+				(length 5.08)
+				(name "OUT-"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "LM2596_Voltage_Regulator"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 5.334 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM2596 Voltage Regulator"
+			(at -0.254 -5.334 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Wolfwagen_Module:LM2596_Voltage_Regulator"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LM2596_Voltage_Regulator_1_1"
+			(rectangle
+				(start -6.35 3.81)
+				(end 6.35 -3.81)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin power_in line
+				(at -8.89 2.54 0)
+				(length 2.54)
+				(name "IN+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -8.89 -2.54 0)
+				(length 2.54)
+				(name "IN-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 8.89 2.54 180)
+				(length 2.54)
+				(name "OUT+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 8.89 -2.54 180)
+				(length 2.54)
+				(name "OUT-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "Teensy_4.1"
 		(pin_names
 			(offset 0.762)
@@ -9,8 +308,12 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
 			(at -19.05 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20,6 +323,8 @@
 		)
 		(property "Value" "Teensy_4.1"
 			(at 19.05 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29,6 +334,8 @@
 		)
 		(property "Footprint" "Teensy 4.1:MODULE_DEV-16771"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(hide yes)
 			(effects
 				(font
@@ -38,6 +345,8 @@
 		)
 		(property "Datasheet" "https://www.pjrc.com/store/teensy41.html"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(hide yes)
 			(effects
 				(font
@@ -47,6 +356,8 @@
 		)
 		(property "Description" "Module for the existing Teensy 4.1 carrier footprint"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(hide yes)
 			(effects
 				(font
@@ -140,6 +451,60 @@
 					)
 				)
 			)
+			(pin power_out line
+				(at 24.13 -5.08 180)
+				(length 5.08)
+				(name "3.3V"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "3.3V_1"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 24.13 -7.62 180)
+				(length 5.08)
+				(name "3.3V"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "3.3V_2"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 24.13 -10.16 180)
+				(length 5.08)
+				(name "3.3V"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "3.3V_3"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
 			(pin bidirectional line
 				(at -24.13 -10.16 0)
 				(length 5.08)
@@ -169,6 +534,24 @@
 					)
 				)
 				(number "5"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 24.13 -12.7 180)
+				(length 5.08)
+				(name "USB_HOST_5V"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "5V"
 					(effects
 						(font
 							(size 0.95 0.95)
@@ -359,7 +742,7 @@
 			(pin bidirectional line
 				(at -24.13 -40.64 0)
 				(length 5.08)
-				(name "A2 / SCL1"
+				(name "A2_/_SCL1"
 					(effects
 						(font
 							(size 1.05 1.05)
@@ -377,7 +760,7 @@
 			(pin bidirectional line
 				(at -24.13 -43.18 0)
 				(length 5.08)
-				(name "A3 / SDA1"
+				(name "A3_/_SDA1"
 					(effects
 						(font
 							(size 1.05 1.05)
@@ -395,7 +778,7 @@
 			(pin bidirectional line
 				(at -24.13 -45.72 0)
 				(length 5.08)
-				(name "A4 / SDA / PWM"
+				(name "A4_/_SDA_/_PWM"
 					(effects
 						(font
 							(size 1.05 1.05)
@@ -413,7 +796,7 @@
 			(pin bidirectional line
 				(at -24.13 -48.26 0)
 				(length 5.08)
-				(name "A5 / SCL / PWM"
+				(name "A5_/_SCL_/_PWM"
 					(effects
 						(font
 							(size 1.05 1.05)
@@ -467,7 +850,7 @@
 			(pin bidirectional line
 				(at -24.13 -55.88 0)
 				(length 5.08)
-				(name "A8 / CTX1"
+				(name "A8_/_CTX1"
 					(effects
 						(font
 							(size 1.05 1.05)
@@ -485,7 +868,7 @@
 			(pin bidirectional line
 				(at -24.13 -58.42 0)
 				(length 5.08)
-				(name "A9 / CRX1"
+				(name "A9_/_CRX1"
 					(effects
 						(font
 							(size 1.05 1.05)
@@ -824,17 +1207,17 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 24.13 0 180)
+			(pin bidirectional line
+				(at 24.13 -33.02 180)
 				(length 5.08)
-				(name "VIN"
+				(name "D+"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "VIN"
+				(number "D+"
 					(effects
 						(font
 							(size 0.95 0.95)
@@ -842,89 +1225,17 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 24.13 -2.54 180)
+			(pin bidirectional line
+				(at 24.13 -35.56 180)
 				(length 5.08)
-				(name "VUSB"
+				(name "D-"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "VUSB"
-					(effects
-						(font
-							(size 0.95 0.95)
-						)
-					)
-				)
-			)
-			(pin power_out line
-				(at 24.13 -5.08 180)
-				(length 5.08)
-				(name "3.3V"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "3.3V_1"
-					(effects
-						(font
-							(size 0.95 0.95)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 24.13 -7.62 180)
-				(length 5.08)
-				(name "3.3V"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "3.3V_2"
-					(effects
-						(font
-							(size 0.95 0.95)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 24.13 -10.16 180)
-				(length 5.08)
-				(name "3.3V"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "3.3V_3"
-					(effects
-						(font
-							(size 0.95 0.95)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 24.13 -12.7 180)
-				(length 5.08)
-				(name "USB HOST 5V"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "5V"
+				(number "D-"
 					(effects
 						(font
 							(size 0.95 0.95)
@@ -1022,89 +1333,17 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 24.13 -27.94 180)
-				(length 5.08)
-				(name "USB_GND"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "USB_GND1"
-					(effects
-						(font
-							(size 0.95 0.95)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 24.13 -30.48 180)
-				(length 5.08)
-				(name "USB_GND"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "USB_GND2"
-					(effects
-						(font
-							(size 0.95 0.95)
-						)
-					)
-				)
-			)
 			(pin bidirectional line
-				(at 24.13 -33.02 180)
+				(at 24.13 -45.72 180)
 				(length 5.08)
-				(name "D+"
+				(name "LED"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "D+"
-					(effects
-						(font
-							(size 0.95 0.95)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 24.13 -35.56 180)
-				(length 5.08)
-				(name "D-"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "D-"
-					(effects
-						(font
-							(size 0.95 0.95)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 24.13 -38.1 180)
-				(length 5.08)
-				(name "VBAT"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "VBAT"
+				(number "LED"
 					(effects
 						(font
 							(size 0.95 0.95)
@@ -1141,24 +1380,6 @@
 					)
 				)
 				(number "PROGRAM"
-					(effects
-						(font
-							(size 0.95 0.95)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 24.13 -45.72 180)
-				(length 5.08)
-				(name "LED"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "LED"
 					(effects
 						(font
 							(size 0.95 0.95)
@@ -1238,85 +1459,53 @@
 					)
 				)
 			)
-		)
-	)
-	(symbol "LM2596_Module"
-		(pin_names
-			(offset 0.762)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(property "Reference" "U"
-			(at -10.16 10.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LM2596_Module"
-			(at 10.16 10.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Wolfwagen_Module:Seloky_LM2596_WireMount_43x21_Top"
-			(at 0 0 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.amazon.com/dp/B0DBVWQGZL"
-			(at 0 0 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Seloky LM2596 adjustable buck module with a four-wire connection"
-			(at 0 0 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "LM2596_Module_0_1"
-			(rectangle
-				(start -10.16 7.62)
-				(end 10.16 -7.62)
-				(stroke
-					(width 0.254)
-					(type solid)
-				)
-				(fill
-					(type background)
-				)
-			)
-		)
-		(symbol "LM2596_Module_1_1"
-			(pin power_in line
-				(at -15.24 3.175 0)
+			(pin passive line
+				(at 24.13 -27.94 180)
 				(length 5.08)
-				(name "IN+"
+				(name "USB_GND"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "1"
+				(number "USB_GND1"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 24.13 -30.48 180)
+				(length 5.08)
+				(name "USB_GND"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "USB_GND2"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 24.13 -38.1 180)
+				(length 5.08)
+				(name "VBAT"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "VBAT"
 					(effects
 						(font
 							(size 0.95 0.95)
@@ -1325,16 +1514,16 @@
 				)
 			)
 			(pin power_in line
-				(at -15.24 -3.175 0)
+				(at 24.13 0 180)
 				(length 5.08)
-				(name "IN-"
+				(name "VIN"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "2"
+				(number "VIN"
 					(effects
 						(font
 							(size 0.95 0.95)
@@ -1342,35 +1531,17 @@
 					)
 				)
 			)
-			(pin power_out line
-				(at 15.24 3.175 180)
+			(pin passive line
+				(at 24.13 -2.54 180)
 				(length 5.08)
-				(name "OUT+"
+				(name "VUSB"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "3"
-					(effects
-						(font
-							(size 0.95 0.95)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 15.24 -3.175 180)
-				(length 5.08)
-				(name "OUT-"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "4"
+				(number "VUSB"
 					(effects
 						(font
 							(size 0.95 0.95)
@@ -1379,5 +1550,6 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 )
