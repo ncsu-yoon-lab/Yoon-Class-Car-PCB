@@ -1,10 +1,5 @@
 (sym_lib_table
 	(version 7)
-	(lib
-		(name "Wolfwagen")
-		(type "KiCad")
-		(uri "${KIPRJMOD}/Wolfwagen.kicad_sym")
-		(options "")
-		(descr "Wolfwagen carrier symbols")
-	)
+	(lib (name "ClassCar") (type "KiCad") (uri "${KIPRJMOD}/libraries/symbols/LM2596_Voltage_Regulator.kicad_sym") (options "") (descr ""))
+	(lib (name "Teensy") (type "KiCad") (uri "${KIPRJMOD}/libraries/symbols/Teensy.kicad_sym") (options "") (descr ""))
 )
